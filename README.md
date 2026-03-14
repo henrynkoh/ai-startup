@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Demand First Guide
 
-## Getting Started
+A Next.js app that presents the full "demand first" playbook in table format: Instagram Reel summary, demand validation techniques, Lean Startup principles, Bible app MVP brainstorm, and top 10 validation ideas.
 
-First, run the development server:
+## Docs
+
+| Doc | Description |
+|-----|-------------|
+| [**Quick Start**](docs/QUICKSTART.md) | Run the app in under a minute |
+| [**Manual**](docs/MANUAL.md) | Full user manual and section-by-section guide |
+| [**Tutorial**](docs/TUTORIAL.md) | Step-by-step tutorial to plan your validation |
+
+## What's inside
+
+- **Home** – Overview and links to all sections
+- **Reel Summary** – Table of the Buildercult Instagram reel (e.g. $180k in 26 days by starting with distribution)
+- **Demand Validation** – Why it matters, techniques table (interviews, landing page, pre-sales, content, concierge, ads, competitor research), and quick 2026 validation framework
+- **Lean Startup** – 5 principles table, Build–Measure–Learn loop, and practical tips
+- **Bible App MVP** – Hypothesis, MVP ideas table (habit builder, voice journal, audio devotional, verse+photo, group accountability), and recommended 4–8 week path
+- **Top 10 Validation Ideas** – Ranked validation ideas for Bible/faith apps with execution steps, benchmarks, effort, and faith-specific tips
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Marketing / ads
 
-To learn more about Next.js, take a look at the following resources:
+Ready-made ad copy for Facebook, Instagram, Threads, Blogger, Naver Blog, Tistory, WordPress, newsletter, and email is in **[marketing/ads/](marketing/ads/)**. Replace `[YOUR_URL]` with your live site. See [marketing/ads/README.md](marketing/ads/README.md) for the file list.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Tech
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Next.js 16 (App Router)
+- TypeScript
+- Tailwind CSS
+- Static content from `lib/data.ts`
