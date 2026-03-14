@@ -62,6 +62,12 @@ export default function Home() {
             Top 10
           </a>
           <a
+            href="#case-study"
+            className="shrink-0 rounded-lg px-3 py-1.5 text-xs font-medium text-violet-700 dark:text-violet-300"
+          >
+            Case Study
+          </a>
+          <a
             href="#quick-path"
             className="shrink-0 rounded-lg px-3 py-1.5 text-xs font-medium text-violet-700 dark:text-violet-300"
           >

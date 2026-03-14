@@ -9,6 +9,7 @@ import {
   bibleAppMvpIdeas,
   recommendedMvpPath,
   bibleValidationIdeas,
+  caseStudy,
 } from "@/lib/data";
 
 function Section({
@@ -258,6 +259,128 @@ export function LandingSections() {
             </TableRow>
           ))}
         </Table>
+      </Section>
+
+      {/* Case Study: KJV Verse Finder (Kingdom vs Grace) */}
+      <Section
+        id="case-study"
+        title="Case Study"
+        subtitle="Start to finish: KJV verse finder for rightly dividing Kingdom Gospel vs Grace Gospel."
+        accent="violet"
+      >
+        <div className="space-y-8">
+          {/* App purpose */}
+          <div>
+            <h3 className="text-lg font-semibold text-zinc-800 dark:text-zinc-200">
+              {caseStudy.appPurpose.title}
+            </h3>
+            <p className="mt-2 text-zinc-600 dark:text-zinc-400">
+              <strong>Problem:</strong> {caseStudy.appPurpose.problem}
+            </p>
+            <p className="mt-2 text-zinc-600 dark:text-zinc-400">
+              <strong>Solution:</strong> {caseStudy.appPurpose.solution}
+            </p>
+          </div>
+
+          {/* Reel application */}
+          <div>
+            <h3 className="text-lg font-semibold text-zinc-800 dark:text-zinc-200">
+              {caseStudy.reelApplication.title}
+            </h3>
+            <Table headers={["Step", "Application"]}>
+              {caseStudy.reelApplication.steps.map(({ step, apply }) => (
+                <TableRow key={step}>
+                  <TableCell className="w-44 font-medium text-zinc-800 dark:text-zinc-200 align-top">
+                    {step}
+                  </TableCell>
+                  <TableCell className="align-top">{apply}</TableCell>
+                </TableRow>
+              ))}
+            </Table>
+          </div>
+
+          {/* Validation techniques application */}
+          <div>
+            <h3 className="text-lg font-semibold text-zinc-800 dark:text-zinc-200">
+              {caseStudy.validationApplication.title}
+            </h3>
+            <Table headers={["Technique", "Application to this app"]}>
+              {caseStudy.validationApplication.techniques.map(({ technique, apply }) => (
+                <TableRow key={technique}>
+                  <TableCell className="w-52 font-medium text-zinc-800 dark:text-zinc-200 align-top">
+                    {technique}
+                  </TableCell>
+                  <TableCell className="align-top">{apply}</TableCell>
+                </TableRow>
+              ))}
+            </Table>
+          </div>
+
+          {/* Lean Startup application */}
+          <div>
+            <h3 className="text-lg font-semibold text-zinc-800 dark:text-zinc-200">
+              {caseStudy.leanApplication.title}
+            </h3>
+            <p className="mb-3 rounded-lg border border-amber-200 bg-amber-50/80 p-3 text-sm text-amber-900 dark:border-amber-800 dark:bg-amber-950/30 dark:text-amber-100">
+              <strong>Hypothesis:</strong> {caseStudy.leanApplication.hypothesis}
+            </p>
+            <Table headers={["Phase", "Application"]}>
+              {caseStudy.leanApplication.bml.map(({ phase, apply }) => (
+                <TableRow key={phase}>
+                  <TableCell className="w-24 font-medium text-zinc-800 dark:text-zinc-200 align-top">
+                    {phase}
+                  </TableCell>
+                  <TableCell className="align-top">{apply}</TableCell>
+                </TableRow>
+              ))}
+            </Table>
+          </div>
+
+          {/* MVP scope */}
+          <div>
+            <h3 className="text-lg font-semibold text-zinc-800 dark:text-zinc-200">
+              {caseStudy.mvpScope.title}
+            </h3>
+            <ul className="list-inside list-disc space-y-1 text-zinc-600 dark:text-zinc-400">
+              {caseStudy.mvpScope.features.map((f) => (
+                <li key={f}>{f}</li>
+              ))}
+            </ul>
+            <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-500">
+              <strong>Out of scope for MVP:</strong> {caseStudy.mvpScope.outOfScope}
+            </p>
+          </div>
+
+          {/* Validation timeline */}
+          <div>
+            <h3 className="text-lg font-semibold text-zinc-800 dark:text-zinc-200">
+              {caseStudy.validationTimeline.title}
+            </h3>
+            <Table headers={["Week", "Actions"]}>
+              {caseStudy.validationTimeline.weeks.map(({ week, actions }) => (
+                <TableRow key={week}>
+                  <TableCell className="w-24 font-medium text-zinc-800 dark:text-zinc-200 align-top">
+                    {week}
+                  </TableCell>
+                  <TableCell className="align-top">{actions}</TableCell>
+                </TableRow>
+              ))}
+            </Table>
+          </div>
+
+          {/* Decision point */}
+          <div className="rounded-xl border-2 border-violet-200 bg-violet-50/80 p-4 dark:border-violet-800 dark:bg-violet-950/30">
+            <h3 className="font-semibold text-violet-900 dark:text-violet-100">
+              {caseStudy.decisionPoint.title}
+            </h3>
+            <p className="mt-2 text-sm text-violet-800 dark:text-violet-200">
+              <strong>Go:</strong> {caseStudy.decisionPoint.go}
+            </p>
+            <p className="mt-2 text-sm text-violet-800 dark:text-violet-200">
+              <strong>Pivot:</strong> {caseStudy.decisionPoint.pivot}
+            </p>
+          </div>
+        </div>
       </Section>
 
       {/* Quick Path */}

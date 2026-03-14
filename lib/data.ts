@@ -247,8 +247,69 @@ export const landingSections = [
   { id: "lean-startup", label: "Lean Startup" },
   { id: "bible-mvp", label: "Bible App MVP" },
   { id: "validation-ideas", label: "Top 10 Validation Ideas" },
+  { id: "case-study", label: "Case Study" },
   { id: "quick-path", label: "Quick Path" },
 ] as const;
+
+// --- Case Study: KJV Verse Finder (Kingdom vs Grace Gospel) ---
+export const caseStudy = {
+  appPurpose: {
+    title: "App purpose",
+    problem:
+      "Believers who want to know the biblical stance on a question or topic often struggle to find the right KJV verses and to rightly divide the word of truth—especially between Kingdom Gospel (Israel, earthly kingdom, law, prophecy) and Grace Gospel (body of Christ, church, current dispensation).",
+    solution:
+      "An app that helps users find proper KJV Bible verses and clarifies whether a passage or topic applies to Kingdom Gospel or Grace Gospel, so they can answer 'What does the Bible say?' with context and sound division.",
+  },
+  reelApplication: {
+    title: "Applying Reel Summary (demand first)",
+    steps: [
+      { step: "1. Build demand first", apply: "Create interest before building: content on 'rightly dividing' and Kingdom vs Grace, waitlist, and small community or email list." },
+      { step: "2. Prove people would pay", apply: "Validate willingness to pay via pre-sale (e.g. lifetime access or early-bird), waitlist with intent survey, or paid concierge (you manually find verses for 10–20 people for a fee)." },
+      { step: "3. Then build the product", apply: "Only after strong signals (e.g. 50+ waitlist, 10+ pre-payments or paid concierge customers), build the MVP: search + KJV verses + simple Kingdom/Grace tagging or short notes." },
+    ],
+  },
+  validationApplication: {
+    title: "Applying demand validation techniques",
+    techniques: [
+      { technique: "Customer interviews (Mom Test)", apply: "Talk to 15–30 people (churches, online forums, Reddit r/Bible, dispensational groups) about how they currently find verses and whether they get confused about Kingdom vs Grace. Ask about the last time they looked up a topic—what worked, what didn't." },
+      { technique: "Landing page + waitlist", apply: "Carrd or simple page: 'Find the right KJV verses and see whether a passage is Kingdom or Grace.' Collect emails. Drive traffic from X, Reddit, Facebook groups, and niche blogs." },
+      { technique: "Pre-sale / early access", apply: "Offer $9–29 'early access' or 'lifetime access' before the app exists. Refund if you don't ship. Even 5–15 payments is strong validation." },
+      { technique: "Concierge MVP", apply: "Manually fulfill the value: 'Send me your question; I'll send you the right KJV verses and a short note on Kingdom vs Grace.' Charge $5–15 per request. Proves demand and sharpens your taxonomy." },
+    ],
+  },
+  leanApplication: {
+    title: "Applying Lean Startup",
+    hypothesis: "Believers who care about rightly dividing will pay or engage for a simple tool that surfaces KJV verses and clarifies Kingdom vs Grace for a given question.",
+    bml: [
+      { phase: "Build", apply: "MVP = landing page + waitlist, or concierge (you answer questions with verses + short division notes), or a minimal search UI with a small tagged verse set (e.g. 50–100 key passages)." },
+      { phase: "Measure", apply: "Track: signups, pre-payments, repeat concierge requests, and qualitative feedback ('This helped me understand')." },
+      { phase: "Learn", apply: "If 50+ signups and 10+ paying/concierge users with positive feedback → persevere and build the app. If weak interest or 'I wouldn’t pay' → pivot (e.g. different audience, free + premium, or different framing)." },
+    ],
+  },
+  mvpScope: {
+    title: "MVP scope (case study)",
+    features: [
+      "User enters a question or topic (e.g. 'tithing', 'sabbath', 'baptism').",
+      "App returns a short list of relevant KJV verses with brief context.",
+      "Each verse or topic tagged/labeled as Kingdom Gospel, Grace Gospel, or 'both / transitional' with one-sentence explanation.",
+      "Simple, fast, mobile-friendly. No account required for basic search; optional account for saved queries or premium.",
+    ],
+    outOfScope: "Full commentary, multiple translations, or deep theology—keep MVP focused on 'right verse + right division.'",
+  },
+  validationTimeline: {
+    title: "Validation timeline (2–4 weeks)",
+    weeks: [
+      { week: "Week 1", actions: "Interviews (10–15). Launch landing page + waitlist. Post in 2–3 communities (Reddit, FB groups, X)." },
+      { week: "Week 2", actions: "Add pre-sale or concierge offer. Run small ad or more organic posts. Aim for 30+ signups, 3–5 payments or concierge requests." },
+      { week: "Week 3–4", actions: "Review signals. If strong → define MVP features and build. If weak → pivot (e.g. different angle, free only, or different audience)." },
+    ],
+  },
+  decisionPoint: {
+    title: "Decision point",
+    go: "Build MVP if: 50+ waitlist and/or 10+ pre-payments or concierge customers, plus positive feedback on 'rightly dividing' and KJV focus.",
+    pivot: "Pivot or kill if: low signups, no payments, or consistent 'I wouldn’t pay for this' in interviews. Consider free-only, different niche, or another product.",
+  },
+} as const;
 
 // GitHub repo link (bottom right).
 export const GITHUB_URL = "https://github.com/henrynkoh/ai-startup";
